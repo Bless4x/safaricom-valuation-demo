@@ -282,7 +282,7 @@
    "group": "Ethiopia (base scenario)",
    "label": "Safaricom ownership",
    "value": "54.09%",
-   "basis": "Effective interest in Safaricom Ethiopia at 30 Sep 2026 (s17 p.27). The other 45.91% is non-controlling interest. Ethiopia's equity value is floored at zero: Safaricom has limited liability for STE's bank debt."
+   "basis": "Effective interest in Safaricom Ethiopia at 30 Sep 2026 (s17 p.27). The other 45.91% is non-controlling interest. Ethiopia's equity value is floored at zero (limited liability): the parental guarantees Safaricom discloses cover STE's network vendors (AR note 32 xi), not its bank debt."
   },
   {
    "group": "Ethiopia (base scenario)",
