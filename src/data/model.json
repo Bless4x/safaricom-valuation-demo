@@ -1,0 +1,318 @@
+{
+ "version": "2026-12-30",
+ "disclaimer": "Independent student project, not investment advice",
+ "price_date": "2026-12-29",
+ "share_price": 33.55,
+ "shares_m": 40065.428,
+ "kenya_net_debt": 129900.0,
+ "associates": 7463.5,
+ "buy_above": 0.15,
+ "sell_below": -0.1,
+ "first_period_mid": 0.0,
+ "tax_rate": 0.3,
+ "kenya": {
+  "rev_fy26": 412089.0,
+  "rev_growth": [
+   0.105,
+   0.095,
+   0.085,
+   0.075,
+   0.065
+  ],
+  "ebit_margin": [
+   0.437,
+   0.44,
+   0.44,
+   0.44,
+   0.44
+  ],
+  "da_pct": 0.125,
+  "capex_fy27": 59500.0,
+  "capex_pct": [
+   null,
+   0.135,
+   0.135,
+   0.135,
+   0.135
+  ],
+  "lease_pct": 0.02,
+  "nwc_pct": 0.0,
+  "h1": {
+   "revenue": 223380.6,
+   "ebitda": 128937.7,
+   "ebit": 101813.0,
+   "capex": 35262.1
+  }
+ },
+ "base": {
+  "wacc": 0.1651209072611371,
+  "ke": 0.181184,
+  "g": 0.06,
+  "margin": 0.44,
+  "capex": 0.135,
+  "eth": "base",
+  "target_price": 32.33090336728638,
+  "kenya_ev": 1417787.9810369702,
+  "upside": -0.03633671036404218,
+  "rating": "HOLD"
+ },
+ "wacc_build": {
+  "rf": 0.125,
+  "default_spread": 0.0637,
+  "beta": 0.86,
+  "mature_erp": 0.042300000000000004,
+  "crp": 0.0971,
+  "kd": 0.104,
+  "we": 0.8517946123148903,
+  "wd": 0.1482053876851097
+ },
+ "wacc_alternatives": [
+  {
+   "method": "kes_mature",
+   "label": "KES 10y yield + beta x mature ERP (no country premium beyond the yield)",
+   "wacc": 0.14825026316962836,
+   "ke": 0.161378
+  },
+  {
+   "method": "damodaran",
+   "label": "BASE: (KES 10y yield - Kenya default spread) + beta x (mature ERP + Kenya CRP)",
+   "wacc": 0.1651209072611371,
+   "ke": 0.181184
+  },
+  {
+   "method": "kes_plus_excess_crp",
+   "label": "KES 10y yield + beta x (mature ERP + (Kenya CRP - default spread))",
+   "wacc": 0.17271721161376125,
+   "ke": 0.190102
+  },
+  {
+   "method": "usd_build",
+   "label": "USD build: (Kenya 2036 USD Eurobond yield - default spread) + beta x total ERP, converted to KES by the KES/USD sovereign yield ratio",
+   "wacc": 0.16624463934343514,
+   "ke": 0.18250325239494547
+  },
+  {
+   "method": "full_stack",
+   "label": "KES 10y yield + beta x (mature ERP + full Kenya CRP) - counts country risk twice (shown, not used)",
+   "wacc": 0.2193802240655956,
+   "ke": 0.24488400000000002
+  },
+  {
+   "method": "rock_ib",
+   "label": "Rock Investment Bank's published WACC (context only)",
+   "wacc": 0.1944,
+   "ke": 0.2122
+  }
+ ],
+ "ethiopia": {
+  "bear": {
+   "ev": 9134.36922878723,
+   "equity_100": 0.0,
+   "scom_share": 0.0,
+   "exit_multiple": 5.02
+  },
+  "base": {
+   "ev": 53336.358229333215,
+   "equity_100": 0.0,
+   "scom_share": 0.0,
+   "exit_multiple": 5.45
+  },
+  "bull": {
+   "ev": 114052.32620217017,
+   "equity_100": 50557.82620217017,
+   "scom_share": 27346.728192753846,
+   "exit_multiple": 7.05
+  },
+  "zero": {
+   "ev": null,
+   "equity_100": 0.0,
+   "scom_share": 0.0,
+   "exit_multiple": null
+  }
+ },
+ "ethiopia_rate": 0.22019999999999998,
+ "ethiopia_net_debt": 63494.5,
+ "eth_ownership": 0.5409,
+ "football_fixed": [
+  {
+   "label": "Trading comps (EV/EBITDA, fwd P/E)",
+   "low": 24.68243444198325,
+   "high": 35.11413355338528,
+   "mark": 29.831186495882367
+  },
+  {
+   "label": "Dividend discount (Ke \u00b11pp, g \u00b11pp)",
+   "low": 21.969857014801043,
+   "high": 28.933054917896044,
+   "mark": 24.88744185376103
+  },
+  {
+   "label": "52-week trading range",
+   "low": 27.4,
+   "high": 39.5,
+   "mark": 33.55
+  },
+  {
+   "label": "Published analyst targets",
+   "low": 38.25,
+   "high": 53.0,
+   "mark": 45.21
+  }
+ ],
+ "comps_range": [
+  24.68243444198325,
+  35.11413355338528
+ ],
+ "assumptions": [
+  {
+   "group": "Kenya forecast",
+   "label": "Revenue growth FY27-FY31",
+   "value": "10.5% / 9.5% / 8.5% / 7.5% / 6.5%",
+   "basis": "FY27: H1 FY27 Kenya total revenue grew 12.5% YoY (s18 slide 52); 10.5% for the full year implies about 8.6% in H2, in line with FY26 growth of 8.1%. Then fades by 1pp a year towards the 6% terminal rate. FY22-FY26 Kenya revenue CAGR was 8.4%."
+  },
+  {
+   "group": "Kenya forecast",
+   "label": "EBIT margin FY27-FY31",
+   "value": "43.7% / 44.0% / 44.0% / 44.0% / 44.0%",
+   "basis": "FY27 margin 43.7% puts Kenya EBIT at about KES 199bn, the top of guidance (195-199bn), because H1 Kenya EBIT grew 13.7% (the mid-point would need H2 growth of only 2.6%). From FY28 held at 44.0%, just under FY26's 44.2% and H1 FY27's 45.6%: no further margin expansion is assumed."
+  },
+  {
+   "group": "Kenya forecast",
+   "label": "D&A % of revenue",
+   "value": "12.5%",
+   "basis": "FY26 Kenya D&A was 12.5% of revenue (EBITDA 233.9bn less EBIT 182.3bn); H1 FY27 12.1%."
+  },
+  {
+   "group": "Kenya forecast",
+   "label": "Capex FY27 (KES m)",
+   "value": "59,500",
+   "basis": "Mid-point of FY27 Kenya capex guidance KES 58-61bn (s1 p.7)."
+  },
+  {
+   "group": "Kenya forecast",
+   "label": "Capex % of revenue FY28-FY31",
+   "value": "- / 13.5% / 13.5% / 13.5% / 13.5%",
+   "basis": "Average Kenya capex intensity FY22-FY26 was 13.5% (range 13.1%-13.8%)."
+  },
+  {
+   "group": "Kenya forecast",
+   "label": "New leases (RoU additions) % of revenue",
+   "value": "2.0%",
+   "basis": "Lease liabilities are treated as debt, so new leases are deducted like capex. FY26 Group RoU depreciation was 2.0% of revenue; Kenya's H1 FY27 lease outflow in its FCF table was 4.4bn, also 2.0% of revenue (s17 p.24)."
+  },
+  {
+   "group": "Kenya forecast",
+   "label": "Working capital investment % of incremental revenue",
+   "value": "0.0%",
+   "basis": "Safaricom runs negative working capital (FY26 inventories + receivables - current payables = -39.2bn), which would release cash as it grows. We conservatively assume none."
+  },
+  {
+   "group": "Kenya forecast",
+   "label": "Cash tax rate on EBIT",
+   "value": "30.0%",
+   "basis": "Kenya statutory corporate tax 30% (PwC, m15). Kenya's H1 FY27 implied rate was about 31.6% (PAT 66.3bn on PBT of about 96.8bn, s18 slide 52 and s17 p.24), so 30% is slightly generous."
+  },
+  {
+   "group": "Valuation",
+   "label": "Valuation date",
+   "value": "2026-12-31",
+   "basis": "Net debt is taken at 30 Sep 2026 (latest balance sheet). Only cash flows after that date are counted: H2 FY27 = FY27E less H1 FY27 actual on the same definition. Mid-period discounting from 31 Dec 2026."
+  },
+  {
+   "group": "Valuation",
+   "label": "Terminal growth (KES, nominal)",
+   "value": "6.0%",
+   "basis": "IMF WEO (Oct 2026) sees Kenyan inflation at 5.0% and real GDP growth at 5.0% in 2031 (about 10% nominal). We use 5.0% inflation + 1.0% real growth for a mature, high-share business. Rock IB used 5.0%."
+  },
+  {
+   "group": "Valuation",
+   "label": "Cost of equity method",
+   "value": "Damodaran local-currency build",
+   "basis": "Ke = (KES 10y yield - Kenya default spread) + beta x (mature ERP + Kenya CRP). Removing the default spread from the KES yield stops country risk being counted twice. Alternatives are shown in the WACC sheet."
+  },
+  {
+   "group": "Valuation",
+   "label": "Beta",
+   "value": "0.86",
+   "basis": "Bloomberg adjusted beta, 1-year weekly vs NSE 20 (Rock IB, Jul 2026). Peer 5y betas 0.28-0.82."
+  },
+  {
+   "group": "Valuation",
+   "label": "Pre-tax cost of debt",
+   "value": "10.40%",
+   "basis": "Coupon on Safaricom's KES 20bn 5-year Green MTN (Dec 2025); Kenyan bank facilities averaged 10.6% in FY26 (AR note 16)."
+  },
+  {
+   "group": "Valuation",
+   "label": "Capital structure",
+   "value": "Market values, 30 Sep 2026 debt",
+   "basis": "Equity = 33.55 x 40.07bn shares. Debt = borrowings 139.1bn + lease liabilities & licence payables 94.8bn."
+  },
+  {
+   "group": "Ethiopia (base scenario)",
+   "label": "Revenue growth FY27-FY31",
+   "value": "40% / 35% / 30% / 25% / 20%",
+   "basis": "H1 FY27 Ethiopia total revenue +74.2% YoY in KES (s18 slide 52); FY27 +40% because H1 comparatives get tougher. IMF sees Ethiopian nominal GDP growth of about 21% in 2027, so growth fades to 20% by FY31."
+  },
+  {
+   "group": "Ethiopia (base scenario)",
+   "label": "EBITDA margin FY27-FY31",
+   "value": "5% / 15% / 23% / 29% / 33%",
+   "basis": "H1 FY27 EBITDA margin was -3.9%; management's target is EBITDA break-even. FY27 at 5% with D&A of 15bn gives EBIT of about -13.8bn, inside guidance (-15 to -12bn). Margin ramps to 33% by FY31, still below the 40%+ typical of mature African operators."
+  },
+  {
+   "group": "Ethiopia (base scenario)",
+   "label": "Capex",
+   "value": "FY27 7,500; then - / 25% / 22% / 20% / 18%",
+   "basis": "FY27: mid-point of guidance KES 6-9bn. Then a falling share of revenue as the network build-out matures."
+  },
+  {
+   "group": "Ethiopia (base scenario)",
+   "label": "Exit EV/EBITDA at FY31",
+   "value": "Peer median (excl. Vodacom)",
+   "basis": "Median trailing EV/EBITDA of MTN Group, Airtel Africa and MTN Nigeria (StockAnalysis, 29 Dec 2026). Bear uses the lowest, bull the highest incl. Vodacom."
+  },
+  {
+   "group": "Ethiopia (base scenario)",
+   "label": "Discount rate",
+   "value": "KES riskless + 1.0 x (mature ERP + Ethiopia CRP)",
+   "basis": "Same build as Kenya but with Ethiopia's 11.66% CRP and a beta of 1.0 (start-up, loss-making, all-equity). About 22%."
+  },
+  {
+   "group": "Ethiopia (base scenario)",
+   "label": "Safaricom ownership",
+   "value": "54.09%",
+   "basis": "Effective interest in Safaricom Ethiopia at 30 Sep 2026 (s17 p.27). The other 45.91% is non-controlling interest. Ethiopia's equity value is floored at zero: Safaricom has limited liability for STE's bank debt."
+  },
+  {
+   "group": "Ethiopia (base scenario)",
+   "label": "Ethiopia D&A (excl. IAS 29), KES m",
+   "value": "15,000 a year",
+   "basis": "FY26 Ethiopia D&A of 22.4bn less 7.4bn IAS 29 unwinding. Used only for the P&L/EPS forecast, not the DCF."
+  },
+  {
+   "group": "Group P&L",
+   "label": "Net finance cost (KES m a year)",
+   "value": "Kenya -9,976.4; Ethiopia & other -9,844.2",
+   "basis": "H1 FY27 actuals x 2: Kenya net finance cost -4,988.2 (s17 p.24); Group -9,910.3 less Kenya."
+  },
+  {
+   "group": "Group P&L",
+   "label": "Dividend payout ratio",
+   "value": "80%",
+   "basis": "FY22-FY26 payout averaged 77% (FY26 84%). Used for the DDM cross-check."
+  },
+  {
+   "group": "Group P&L",
+   "label": "IAS 29",
+   "value": "Excluded from forecasts",
+   "basis": "Guidance excludes IAS 29. The unwinding is non-cash (mainly extra Ethiopia D&A), so it does not touch the DCF."
+  },
+  {
+   "group": "Rating",
+   "label": "Rule",
+   "value": "Buy > +15%; Hold -10% to +15%; Sell < -10%",
+   "basis": "Upside = target price / last close (33.55 on 29 Dec 2026) - 1."
+  }
+ ]
+}
